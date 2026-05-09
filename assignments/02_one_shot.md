@@ -1,13 +1,12 @@
 # 02_one_shot.md
 
-## What it means
-One-shot prompting gives the AI one example before the actual task.
+## Practical Task
+Convert an informal sentence into a professional sentence using one example.
 
-## When to use it
-Use it when you want the model to follow a specific style or format.
+## Rules
+- Include only one example.
+- Then ask the real task.
 
-## Example
-Show one professional sentence example before asking for another rewrite.
-
-## Key Takeaway
-One example can guide the model effectively.
+## What Will Be Checked
+- One example is included
+- Output follows the example style
